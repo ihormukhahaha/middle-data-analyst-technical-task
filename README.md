@@ -21,4 +21,3 @@ Run the scripts from the project root directory:
 ## Deliverables
 * `report/report_draft.pdf` — analytical report (up to 3 pages) exported from `report/report_draft.md`.
 * `flagged_accounts.csv` — flagged accounts with coordination indicators and evidence strength.
-* `scr/` & `notebooks/exploration.ipynb` — analysis scripts and exploratory notebook.
