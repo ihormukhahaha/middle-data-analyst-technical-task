@@ -1,0 +1,39 @@
+user_id,user_name,total_posts,sim85_dt60_pairs,sim85_dt1440_pairs,sim85_all_time_pairs,partners_dt1440,min_dt_min,evidence_strength,inauthenticity_supported,rationale
+61584868731929,Zahra Kashmir,64,12,303,1880,6,5.12,High,Insufficient_Data,Repeated near-identical posts within <=60 min across multiple accounts
+61584323251412,loveypenny,75,10,342,2450,10,5.12,High,Insufficient_Data,Repeated near-identical posts within <=60 min across multiple accounts
+61583705692879,lran,26,2,145,1560,9,34.32,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61574195876711,Iran Iran,50,2,139,1183,10,11.1,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61586255042680,Viral Army 01,162,2,109,2295,10,34.3,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+100087787507574,Jet Diva,32,2,50,1872,9,34.32,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61579198468885,𝐓𝐡𝐞 𝐇𝐮𝐦𝐚𝐧,71,2,46,3621,4,11.1,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61586004731389,Stoic Habits,27,2,22,864,3,34.3,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61576802285140,Saqi Jan 804 Reaction,72,1,66,596,8,7.73,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61584873298978,Manzoor Ahmed,5,1,6,132,2,55.53,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61587845253515,Iran Military,53,1,2,4,2,32.93,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+100039247248001,Aabrar Khan,3,1,2,8,2,32.93,Medium,Insufficient_Data,At least one high-similarity cross-account post within <=60 min
+61583577205853,Eshal Zehrafatima,31,0,46,262,7,75.08,Low,Insufficient_Data,Frequent high-similarity text matches within 24h without sub-hour bursts
+61585006970215,Dananmore,3,0,10,137,3,74.73,Low,Insufficient_Data,Frequent high-similarity text matches within 24h without sub-hour bursts
+61576771233174,Pakistan Cricket  Sarcasm,34,0,9,920,2,164.38,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61560375486672,Sara Ali Irani,32,0,6,150,4,377.58,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61560018377359,Fatima Ali Iran,29,0,1,143,1,279.47,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61556185213136,Hujjatul Islam Sharif,10,0,1,6,1,122.05,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61585482059771,Babar Ali,5,0,1,1,1,81.25,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61585742410795,ViralAi,1,0,1,1,1,81.25,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61588432720498,মুহাম্মদ  অফিসিয়াল,1,0,1,5,1,254.47,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+100002648296428,Moh Ismail,73,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61581583675895,USAMilitary,63,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61573018645956,Rival Rifqy Aditiya,37,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61583585522130,Pᴀʀɪsᴀ Fᴀʟᴄᴏɴ,33,0,0,3,0,6268.62,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+100088772400808,Nur Hayati Yanti,32,0,0,2,0,7107.88,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61586434711295,Redline Reels,30,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61582253693762,Iranairforcepower,19,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61586361363940,Iran military insight,19,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61584153261762,Fighter.02,11,0,0,1,0,13217.85,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+100066953965286,Build Again,10,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+100083575360488,Mujahid,7,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61584638226745,DL SADU CS LIVE,4,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+100094186855223,Tipu Sultan,3,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61585044202378,The girl,2,0,0,1,0,23169.95,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61578243714747,Kerangka Logika,1,0,0,5,0,1675.87,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61580846113108,Iran Military,1,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
+61587957877549,ABU BILAL,1,0,0,0,0,,None,Insufficient_Data,No strong co-posting signal at sim>=0.85
